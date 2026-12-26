@@ -1,17 +1,21 @@
-body {
-    text-align: center;
-    font-family: sans-serif;
+body{
+    text-align:center;
+    font-family:Arial,sans-serif;
 }
 
-button {
+.row{
+    margin-bottom:4px;
+}
+
+button{
     width:60px;
     height:60px;
-    font-size:25px;
-    margin:3px;
+    font-size:24px;
+    vertical-align:middle;
 }
 
-#reset {
-    width:100px;
-    height:40px;
-    font-size:16px
+#restart{
+    width:110px;
+    height:36px;
+    font-size:15px;
 }

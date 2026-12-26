@@ -8,20 +8,24 @@
 
     <h1>Tic Tac Toe</h1>
 
-    <button id="box1" onclick="play(1)"></button>
-    <button id="box2" onclick="play(2)"></button>
-    <button id="box3" onclick="play(3)"></button>
-    <br>
-    <button id="box4" onclick="play(4)"></button>
-    <button id="box5" onclick="play(5)"></button>
-    <button id="box6" onclick="play(6)"></button>
-    <br>
-    <button id="box7" onclick="play(7)"></button>
-    <button id="box8" onclick="play(8)"></button>
-    <button id="box9" onclick="play(9)"></button>
+    <div class="row">
+        <button id="b1" onclick="putX(1)"></button>
+        <button id="b2" onclick="putX(2)"></button>
+        <button id="b3" onclick="putX(3)"></button>
+    </div>
+    <div class="row">
+        <button id="b4" onclick="putX(4)"></button>
+        <button id="b5" onclick="putX(5)"></button>
+        <button id="b6" onclick="putX(6)"></button>
+    </div>
+    <div class="row">
+        <button id="b7" onclick="putX(7)"></button>
+        <button id="b8" onclick="putX(8)"></button>
+        <button id="b9" onclick="putX(9)"></button>
+    </div>
 
-    <p id="status">Your turn</p>
-    <button id="reset" onclick="resetGame()">Reset</button>
+    <p id="msg">Your turn (X)</p>
+    <button id="restart" onclick="restart()">Play Again</button>
 
     <script src="script.js"></script>
 </body>
